@@ -8,11 +8,11 @@ st.set_page_config(page_title="Energy Theft Detection", layout="wide")
 st.title("⚡ Smart Grid Energy Theft Detection Dashboard")
 
 # Load model
-model = joblib.load(r"C:\Users\MAYURI\Downloads\energy_theft_model.pkl")
-scaler = joblib.load(r"C:\Users\MAYURI\Downloads\energy_scaler.pkl")
+model = joblib.load("energy_theft_model.pkl")
+scaler = joblib.load("energy_scaler.pkl")
 
-# Load dataset
-data = pd.read_csv(r"C:\Users\MAYURI\Downloads\factory_energy_dataset_1000.csv")
+# load dataset
+data = pd.read_csv("factory_energy_dataset_1000.csv")
 
 # Features
 features = data[['voltage','current','power','energy_consumption']]
